@@ -37,7 +37,7 @@ YESBROKER_MARK_SVG = """<svg xmlns="http://www.w3.org/2000/svg" width="64" heigh
   <path d="m39.6 22.2 4.4 4.2 8.8-9.2" stroke="#8DDF55" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round"/>
 </svg>"""
 HERO_IMAGE_URL = (
-    "https://images.unsplash.com/photo-1777196335543-40efd9aee63f"
+    "https://images.unsplash.com/photo-1560518883-ce09059eeffa"
     "?auto=format&fit=crop&w=1800&q=85"
 )
 HERO_IMAGE_PAGE_URL = (
