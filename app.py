@@ -41,7 +41,7 @@ HERO_IMAGE_URL = (
     "?auto=format&fit=crop&w=1800&q=85"
 )
 HERO_IMAGE_PAGE_URL = (
-    "https://unsplash.com/photos/modern-house-nestled-among-lush-green-trees-and-plants-2dJLtlNVDwk"
+    "https://unsplash.com/photos/white-and-red-wooden-house-miniature-on-brown-table-rgJ1J8SDEAY"
 )
 
 NAV_ITEMS = ["Home", "Predict price", "Explore homes", "Market insights", "About"]
